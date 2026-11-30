@@ -1,0 +1,112 @@
+/* ===== 🎯 실전 모드: Visual Studio 2022 다크 테마 흉내 ===== */
+.vs-root { position: fixed; inset: 0; z-index: 9999; display: flex; flex-direction: column; background: #1e1e1e; color: #dcdcdc; font: 13px/1.4 "Segoe UI", "Malgun Gothic", -apple-system, sans-serif; }
+.vs-root .grow { flex: 1; }
+.vs-root button { font: inherit; cursor: pointer; }
+.vs-titlebar { display: flex; align-items: center; gap: 8px; height: 38px; padding: 0 0 0 10px; background: #1f1f1f; border-bottom: 1px solid #2d2d30; color: #cccccc; }
+.vs-logo { color: #b180d7; font-weight: 900; font-size: 18px; }
+.vs-timer { display: flex; flex-direction: column; align-items: flex-end; line-height: 1.1; margin-right: 4px; }
+.vs-timer b { font: 700 16px Consolas, monospace; color: #4ec9b0; }
+.vs-timer b.warn { color: #ffb347; } .vs-timer b.over { color: #f48771; animation: vsblink 1s steps(2) infinite; }
+.vs-timer span { font-size: 11px; color: #8a8a8a; }
+@keyframes vsblink { 50% { opacity: .35; } }
+.vs-ico { background: #2d2d30; border: 1px solid #3f3f46; color: #dcdcdc; width: 30px; height: 26px; border-radius: 4px; }
+.vs-ico:hover { background: #3e3e42; }
+.vs-close { background: transparent; border: 0; color: #ccc; width: 46px; height: 38px; font-size: 15px; }
+.vs-close:hover { background: #e81123; color: #fff; }
+.vs-toolbar { display: flex; align-items: center; gap: 6px; padding: 5px 8px; background: #2d2d30; border-bottom: 1px solid #3f3f46; flex-wrap: wrap; }
+.vs-toolbar .sep { width: 1px; height: 22px; background: #46464d; margin: 0 2px; }
+.vs-stages { display: flex; gap: 3px; }
+.vs-stage { background: #333337; border: 1px solid #434346; color: #dcdcdc; padding: 3px 10px; border-radius: 3px; }
+.vs-stage.on { background: #094771; border-color: #007acc; color: #fff; }
+.vs-stage small { color: #89d185; font-size: 11px; }
+.vs-run { background: #333337; border: 1px solid #434346; color: #89d185; padding: 3px 10px; border-radius: 3px; font-weight: 600; }
+.vs-run:hover, .vs-btn:hover, .vs-stage:hover { background: #3e3e42; }
+.vs-btn { background: #333337; border: 1px solid #434346; color: #dcdcdc; padding: 3px 9px; border-radius: 3px; }
+.vs-btn.sm { padding: 1px 6px; font-size: 11px; float: right; }
+.vs-btn.dim { color: #8a8a8a; }
+.vs-argl { display: flex; align-items: center; gap: 5px; color: #a0a0a0; font-size: 12px; }
+.vs-args { width: 170px; background: #1e1e1e; border: 1px solid #434346; color: #dcdcdc; padding: 3px 6px; font: 13px Consolas, monospace; border-radius: 2px; }
+.vs-main { flex: 1; display: flex; min-height: 0; }
+.vs-prob { width: 290px; flex: none; overflow: auto; background: #252526; border-right: 1px solid #3f3f46; padding: 0 10px 12px; }
+.vs-prob[hidden] { display: none; }
+.vs-prob.wide { width: 46%; }
+.prob-pdf { width: 100%; height: 62vh; border: 1px solid #3f3f46; background: #fff; margin: 6px 0 4px; }
+.prob-t { font-weight: 700; margin: 8px 0 6px; color: #fff; }
+.prob-b { white-space: pre-wrap; font-size: 12.5px; color: #cfcfcf; line-height: 1.55; }
+.prob-req { margin-top: 10px; font-size: 12px; color: #a0a0a0; }
+.prob-req code, .vs-root code { font-family: Consolas, monospace; color: #dcdcaa; background: #1e1e1e; padding: 0 4px; border-radius: 2px; }
+.prob-ex { margin-top: 10px; font-size: 12px; } .prob-ex pre { background: #1e1e1e; padding: 6px; margin: 6px 0; font: 12px Consolas, monospace; }
+.vs-center { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+.vs-tabs { display: flex; background: #252526; height: 30px; flex: none; }
+.vs-tab { display: flex; align-items: center; gap: 6px; padding: 0 12px; color: #9d9d9d; border-right: 1px solid #1e1e1e; cursor: pointer; font-size: 12.5px; }
+.vs-tab.on { background: #1e1e1e; color: #fff; border-top: 2px solid #007acc; }
+.vs-tab i { color: #fff; font-style: normal; } .vs-tab b { color: #888; font-weight: 400; padding: 0 2px; } .vs-tab b:hover { color: #fff; }
+.vs-edbox { flex: 1; min-height: 0; display: flex; flex-direction: column; background: #1e1e1e; }
+.vs-scroll { flex: 1; display: flex; overflow: auto; min-height: 0; }
+.vs-gut { position: sticky; left: 0; z-index: 2; flex: none; min-width: 46px; padding: 8px 10px 8px 0; text-align: right; background: #1e1e1e; color: #2b91af; font: 14px/20px Consolas, "Cascadia Mono", "D2Coding", monospace; user-select: none; height: max-content; min-height: 100%; box-sizing: border-box; }
+.vs-gut .g-err { color: #fff; background: #5a1d1d; box-shadow: inset 3px 0 #f14c4c; }
+.vs-gut .g-warn { color: #fff; background: #4b3f12; box-shadow: inset 3px 0 #cca700; }
+.vs-code { position: relative; flex: 1; min-width: max-content; }
+.vs-hl, .vs-ta { margin: 0; padding: 8px 40px 8px 10px; font: 14px/20px Consolas, "Cascadia Mono", "D2Coding", "Malgun Gothic", monospace; tab-size: 4; white-space: pre; font-variant-ligatures: none; letter-spacing: 0; box-sizing: border-box; }
+.vs-hl { color: #dcdcdc; pointer-events: none; min-height: 100%; }
+.vs-ta { position: absolute; inset: 0; width: 100%; height: 100%; background: transparent; color: transparent; caret-color: #fff; border: 0; outline: 0; resize: none; overflow: hidden; z-index: 1; }
+.vs-ta::selection { background: rgba(38, 79, 120, .85); color: transparent; }
+.vs-curline { position: absolute; left: 0; right: 0; height: 20px; border: 2px solid #282828; box-sizing: border-box; pointer-events: none; }
+.c-kw { color: #569cd6; } .c-kw2 { color: #d8a0df; } .c-ty { color: #4ec9b0; } .c-fn { color: #dcdcaa; } .c-st { color: #d69d85; }
+.c-nu { color: #b5cea8; } .c-cm { color: #57a64a; } .c-pp { color: #9b9b9b; } .c-ma { color: #beb7ff; } .c-id { color: #9cdcfe; }
+.vs-filebar { padding: 6px 10px; background: #252526; border-bottom: 1px solid #3f3f46; display: flex; gap: 10px; align-items: center; font-size: 12px; }
+.vs-filebar .dim { color: #8a8a8a; }
+.vs-txt { flex: 1; background: #1e1e1e; color: #dcdcdc; border: 0; outline: 0; resize: none; padding: 8px 12px; font: 14px/20px Consolas, "D2Coding", monospace; tab-size: 8; }
+.vs-bottom { height: 200px; flex: none; display: flex; flex-direction: column; border-top: 1px solid #3f3f46; background: #1e1e1e; }
+.vs-btabs { display: flex; background: #252526; }
+.vs-btabs button { background: transparent; border: 0; color: #9d9d9d; padding: 5px 12px; font-size: 12px; }
+.vs-btabs button.on { color: #fff; border-bottom: 2px solid #007acc; background: #1e1e1e; }
+.cnt-err { color: #f48771; font-weight: 700; } .cnt-warn { color: #ffb347; font-weight: 700; } .cnt-ok { color: #89d185; }
+.vs-bbody { flex: 1; overflow: auto; }
+.vs-out { margin: 0; padding: 6px 10px; font: 12.5px/1.5 Consolas, monospace; color: #dcdcdc; white-space: pre-wrap; }
+.vs-err { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.vs-err th { text-align: left; color: #9d9d9d; font-weight: 400; padding: 3px 8px; border-bottom: 1px solid #3f3f46; }
+.vs-err td { padding: 4px 8px; border-bottom: 1px solid #2d2d30; vertical-align: top; }
+.vs-err td:first-child { width: 22px; } .vs-err td:last-child { width: 40px; color: #9d9d9d; }
+.vs-err tr[data-line] { cursor: pointer; } .vs-err tr[data-line]:hover { background: #2a2d2e; }
+.vs-err .hint { color: #89d185; margin-top: 2px; }
+.lint-top { padding: 5px 10px; color: #9d9d9d; font-size: 12px; }
+.vs-empty { padding: 12px; color: #9d9d9d; }
+.vs-exp { width: 270px; flex: none; overflow: auto; background: #252526; border-left: 1px solid #3f3f46; padding-bottom: 12px; }
+.exp-h { padding: 7px 10px; font-size: 12px; color: #cccccc; background: #2d2d30; border-bottom: 1px solid #3f3f46; text-transform: none; }
+.exp-row { padding: 3px 10px; white-space: nowrap; font-size: 12.5px; display: flex; align-items: center; gap: 6px; }
+.exp-proj { font-weight: 600; } .exp-sub { color: #9d9d9d; padding-left: 20px; font-size: 12px; white-space: normal; }
+.exp-file { padding-left: 24px; cursor: pointer; } .exp-file:hover { background: #2a2d2e; } .exp-file.on { background: #37373d; }
+.exp-file em { font-style: normal; font-size: 10.5px; padding: 0 5px; border-radius: 3px; }
+.exp-file em.mod { background: #6b4b00; color: #ffd27a; } .exp-file em.new { background: #0e4f2a; color: #89d185; } .exp-file em.mod2 { color: #c5a35a; }
+.exp-reset { margin-left: auto; background: #333337; border: 1px solid #434346; color: #dcdcdc; border-radius: 3px; padding: 0 6px; }
+.exp-resetall { margin: 10px 10px 4px; width: calc(100% - 20px); }
+.exp-note { padding: 0 10px; font-size: 11px; color: #8a8a8a; line-height: 1.5; }
+.vs-statusbar { display: flex; gap: 16px; align-items: center; height: 24px; padding: 0 10px; background: #007acc; color: #fff; font-size: 12px; flex: none; }
+.vs-statusbar.busy { background: #68217a; } .vs-statusbar.run { background: #ca5100; } .vs-statusbar.err { background: #a1260d; }
+/* 디버그 콘솔 창 */
+.vs-console { position: fixed; right: 60px; bottom: 60px; width: 760px; height: 440px; min-width: 360px; min-height: 200px; resize: both; overflow: hidden; display: flex; flex-direction: column; background: #0c0c0c; border: 1px solid #555; box-shadow: 0 12px 40px rgba(0, 0, 0, .6); z-index: 10001; outline: 0; }
+.con-title { display: flex; justify-content: space-between; align-items: center; height: 30px; padding-left: 10px; background: #1f1f1f; color: #ddd; font-size: 12px; cursor: move; user-select: none; }
+.con-title button { background: transparent; border: 0; color: #ddd; width: 44px; height: 30px; }
+.con-title button:hover { background: #e81123; color: #fff; }
+.con-body { flex: 1; overflow: auto; padding: 6px 8px; font: 15px/1.35 Consolas, "D2Coding", "Malgun Gothic", monospace; color: #cccccc; white-space: pre-wrap; word-break: break-all; cursor: text; }
+.con-sys { color: #cccccc; }
+.con-in { background: transparent; border: 0; outline: 0; color: #cccccc; font: inherit; padding: 0; margin: 0; width: 60%; caret-color: #cccccc; }
+.vs-toast { position: fixed; left: 50%; bottom: 40px; transform: translateX(-50%); background: #333337; border: 1px solid #007acc; color: #fff; padding: 8px 14px; border-radius: 4px; z-index: 10002; box-shadow: 0 6px 20px rgba(0, 0, 0, .5); }
+.vs-modal { position: fixed; inset: 0; background: rgba(0, 0, 0, .55); z-index: 10003; display: flex; align-items: center; justify-content: center; }
+.vs-modal-box { background: #252526; border: 1px solid #3f3f46; padding: 16px 18px; max-width: 760px; width: 90%; max-height: 85vh; overflow: auto; }
+.vs-modal-box.wide { max-width: 1000px; }
+.vs-modal-box h3 { margin: 0 0 10px; font-size: 15px; color: #fff; }
+.vs-hist { width: 100%; border-collapse: collapse; font-size: 12.5px; } .vs-hist td, .vs-hist th { padding: 5px 8px; border-bottom: 1px solid #3f3f46; text-align: left; }
+.vs-hl.sol { background: #1e1e1e; padding: 10px; overflow: auto; max-height: 65vh; }
+/* 메인 화면의 실전 모드 진입 버튼 */
+.exam-launch { background: linear-gradient(135deg, #68217a, #007acc); color: #fff !important; border: 0 !important; font-weight: 800; }
+/* 사이트 전용 */
+html, body { margin: 0; background: #1e1e1e; }
+.vs-loading { position: fixed; left: 50%; top: 46px; transform: translateX(-50%); z-index: 10004; background: #252526; border: 1px solid #007acc; color: #dcdcdc; padding: 10px 16px; border-radius: 6px; font: 13px "Segoe UI", "Malgun Gothic", sans-serif; width: min(520px, 90vw); box-shadow: 0 8px 30px rgba(0,0,0,.5); }
+.vs-loading .ld-bar { height: 6px; background: #3f3f46; border-radius: 3px; margin: 8px 0 4px; overflow: hidden; }
+.vs-loading .ld-bar i { display: block; height: 100%; background: #007acc; transition: width .2s; }
+.vs-loading span { font-size: 12px; color: #9d9d9d; }
+.con-err { color: #f48771; }
+.con-in:disabled { opacity: 0; }
+.help { margin: 0; padding-left: 18px; line-height: 1.8; font-size: 13px; }

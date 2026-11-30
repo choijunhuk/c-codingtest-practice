@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>C 코딩테스트 실전 연습 (VS 모드)</title>
+  <meta name="description" content="Visual Studio 같은 화면에서 C 코딩테스트 실전 연습 · 브라우저 안에서 실제 clang으로 컴파일 · 타이머 · 대화형 콘솔">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>∞</text></svg>">
+  <link rel="stylesheet" href="exam.css">
+</head>
+<body>
+  <noscript>자바스크립트를 켜야 쓸 수 있어요.</noscript>
+  <script src="problems.js"></script>
+  <script src="exam.js"></script>
+  <script>
+    if (!("DecompressionStream" in window) || !("WebAssembly" in window)) {
+      document.body.innerHTML = '<p style="color:#ddd;font:15px sans-serif;padding:24px">이 브라우저에서는 C 컴파일러를 돌릴 수 없어요. 크롬·엣지 최신 버전(또는 사파리 16.4+)으로 열어 주세요.</p>';
+    } else {
+      window.EXAM.open();
+    }
+  </script>
+</body>
+</html>
